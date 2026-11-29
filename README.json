@@ -37,7 +37,7 @@
             "language": "Dockerfile",
             "license": "MIT",
             "last_commit": "2026-11-28T00:45:38Z",
-            "open_issues": 83,
+            "open_issues": 84,
             "owner": "commercialhaskell",
             "repo": "stackage",
             "stars": 550,
@@ -171,7 +171,7 @@
             "open_issues": 62,
             "owner": "BayesWitnesses",
             "repo": "m2cgen",
-            "stars": 3002,
+            "stars": 3001,
             "topics": [
               "c",
               "csharp",
@@ -268,11 +268,11 @@
             "id": 229407566,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T23:11:44Z",
-            "open_issues": 1081,
+            "last_commit": "2026-11-28T20:02:40Z",
+            "open_issues": 1071,
             "owner": "simplex-chat",
             "repo": "simplex-chat",
-            "stars": 19789,
+            "stars": 19794,
             "topics": [
               "chat",
               "double-ratchet",
@@ -421,7 +421,7 @@
                 "open_issues": 13,
                 "owner": "bitemyapp",
                 "repo": "learnhaskell",
-                "stars": 8031,
+                "stars": 8030,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:48:54.804Z"
@@ -503,7 +503,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T05:27:29.000Z",
+    "last_updated": "2026-11-29T04:31:41.263Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.",
