@@ -36,8 +36,8 @@
             "id": 6774018,
             "language": "Dockerfile",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:45:38Z",
-            "open_issues": 84,
+            "last_commit": "2026-11-29T22:31:36Z",
+            "open_issues": 81,
             "owner": "commercialhaskell",
             "repo": "stackage",
             "stars": 550,
@@ -88,7 +88,7 @@
             "open_issues": 266,
             "owner": "lightbend",
             "repo": "config",
-            "stars": 6324,
+            "stars": 6323,
             "topics": [
               "configuration-library",
               "hocon",
@@ -268,11 +268,11 @@
             "id": 229407566,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T20:02:40Z",
-            "open_issues": 1071,
+            "last_commit": "2026-11-29T14:59:07Z",
+            "open_issues": 1081,
             "owner": "simplex-chat",
             "repo": "simplex-chat",
-            "stars": 19794,
+            "stars": 19803,
             "topics": [
               "chat",
               "double-ratchet",
@@ -421,7 +421,7 @@
                 "open_issues": 13,
                 "owner": "bitemyapp",
                 "repo": "learnhaskell",
-                "stars": 8030,
+                "stars": 8031,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:48:54.804Z"
@@ -503,7 +503,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T04:31:41.263Z",
+    "last_updated": "2026-11-30T05:01:20.522Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.",
