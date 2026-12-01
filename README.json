@@ -36,8 +36,8 @@
             "id": 6774018,
             "language": "Dockerfile",
             "license": "MIT",
-            "last_commit": "2026-11-29T22:31:36Z",
-            "open_issues": 81,
+            "last_commit": "2026-12-01T11:20:02Z",
+            "open_issues": 85,
             "owner": "commercialhaskell",
             "repo": "stackage",
             "stars": 550,
@@ -109,7 +109,7 @@
             "id": 67623822,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-23T20:03:58Z",
+            "last_commit": "2026-11-30T19:55:54Z",
             "open_issues": 152,
             "owner": "dhall-lang",
             "repo": "dhall-haskell",
@@ -144,7 +144,7 @@
             "open_issues": 8,
             "owner": "meta",
             "repo": "Haxl",
-            "stars": 4368,
+            "stars": 4369,
             "topics": []
           },
           "first_seen": "2026-08-28T07:48:54.804Z"
@@ -268,11 +268,11 @@
             "id": 229407566,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T14:59:07Z",
-            "open_issues": 1081,
+            "last_commit": "2026-12-01T10:59:44Z",
+            "open_issues": 1086,
             "owner": "simplex-chat",
             "repo": "simplex-chat",
-            "stars": 19803,
+            "stars": 19809,
             "topics": [
               "chat",
               "double-ratchet",
@@ -503,7 +503,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T05:01:20.522Z",
+    "last_updated": "2026-12-01T12:56:36.839Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.",
@@ -515,7 +515,7 @@
       "open_issues": 17,
       "owner": "krispo",
       "repo": "awesome-haskell",
-      "stars": 3275,
+      "stars": 3274,
       "topics": []
     },
     "original_repository_sha": "acb1dca40bb9045d2d93d9649209ed9928aad2d8",
