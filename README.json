@@ -36,8 +36,8 @@
             "id": 6774018,
             "language": "Dockerfile",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:20:02Z",
-            "open_issues": 85,
+            "last_commit": "2026-12-02T11:12:05Z",
+            "open_issues": 82,
             "owner": "commercialhaskell",
             "repo": "stackage",
             "stars": 550,
@@ -268,11 +268,11 @@
             "id": 229407566,
             "language": "Haskell",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T10:59:44Z",
-            "open_issues": 1086,
+            "last_commit": "2026-12-02T13:10:21Z",
+            "open_issues": 1085,
             "owner": "simplex-chat",
             "repo": "simplex-chat",
-            "stars": 19809,
+            "stars": 19823,
             "topics": [
               "chat",
               "double-ratchet",
@@ -503,7 +503,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:56:36.839Z",
+    "last_updated": "2026-12-02T19:05:05.315Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.",
